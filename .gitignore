@@ -10,3 +10,7 @@ data/
 
 # Mac junk
 .DS_Store
+# Python / editor
+.venv/
+.idea/
+__pycache__/
