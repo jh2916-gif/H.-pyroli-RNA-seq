@@ -5,8 +5,11 @@
 *.bai
 results/
 work/
+expanse/
 .nextflow*
-data/
+data/*
+!data/metadata.csv
+!data/paper_expected.csv
 
 # Mac junk
 .DS_Store

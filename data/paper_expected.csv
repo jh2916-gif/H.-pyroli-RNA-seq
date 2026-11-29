@@ -1,0 +1,7 @@
+gene,comparison,expected,source,note
+SLC7A11,IGF2BP1 vs pCDH,up,"Fig 5B, 5C, 6A","5B qPCR cells were also infected with H. pylori. The paper says IGF2BP1 stabilizes this mRNA after transcription, so RNA-seq may not show it."
+GPX4,IGF2BP1 vs pCDH,up,Fig 5B,"qPCR in cells co-cultured with H. pylori."
+NFE2L2,IGF2BP1 vs pCDH,up,Fig 5B,"NFE2L2 is the gene name for NRF2. The increase in the paper is small and not significant."
+TGFBR1,IGF2BP1 vs pCDH,up,Fig 5B,"qPCR in cells co-cultured with H. pylori."
+SLC7A11,hpylori vs pCDH,up,Fig 5A,"The paper compares to uninfected NC cells. Here the reference is pCDH vector cells."
+IGF2BP1,hpylori vs pCDH,up,Fig 1A,"qPCR time course vs control, not significant at 6 h. Here the reference is pCDH vector cells."
