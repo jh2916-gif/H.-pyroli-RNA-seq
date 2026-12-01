@@ -74,11 +74,11 @@ The other settings (cutoffs, output folder, genes to look up, pathway libraries,
 
 ## Comparison with the Published Figures 
 
-The PubMed publication states that RNA seq computational results must be requested. To save time, the comparison was based on the publicly available figures, which were used to qualitatively interpret results. 
+The paper (Ning et al., Advanced Science 2026) deposited its raw RNA-seq data in GEO, but its own results, such as the DEG lists, are not public (they are available from the authors on request). So I compared my results with the paper's figures instead, and only qualitatively.
 
 To do this, an automated check was created. At the end `main.py` reads `data/paper_expected.csv` (gene, comparison, up or down in the paper) and compares it to the DESeq2 results. Each gene gets a status: agrees, disagrees, same or opposite direction but not significant, not tested, or comparison not run. The table is printed and saved as `results/paper_check.csv`. If `data/paper_expected.csv` is missing the check is skipped.
 
-I only have the paper's main figures, not its gene lists, so the expected directions were read from the figures by eye (qPCR and western blots). They are not exact and should be checked against the figures.
+The expected directions were read from the paper's figures and captions, so they are not exact and should be checked against the figures. Most of them come from qPCR and western blots, which are not RNA-seq. Only Fig 5A (SLC7A11 in infected cells) is a transcriptomic result.
 
 Because the two negative controls were dropped (limited Expanse allocation), the paper's H. pylori vs control comparison and its 245 overlapping DEGs can not be reproduced. H. pylori vs pCDH is only a rough stand-in: pCDH is a vector cell line, and both comparisons share the same pCDH reference, so they are not independent.
 
